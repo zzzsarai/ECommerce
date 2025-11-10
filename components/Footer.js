@@ -22,7 +22,7 @@ const Footer = () => {
             Quality and taste guaranteed.
           </p>
         </div>
-        
+
         {/* Contact Section */}
         <div className="footer-section contact">
           <h3>Contact Us</h3>

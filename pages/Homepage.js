@@ -19,11 +19,14 @@ function Homepage({ addToCart }) {
         <SearchBar onSearch={handleSearch} />
       </div>
 
-      {searchQuery && (
-        <p className="text-center text-gray-700 mb-4">
+     {searchQuery && (
+        <p
+          style={{ textAlign: "center", color: "#4b5563", marginBottom: "1rem" }}
+        >
           You searched for: <strong>{searchQuery}</strong>
         </p>
       )}
+
 
       <Catalog searchQuery={searchQuery} addToCart={addToCart} />
       <Footer />

@@ -121,7 +121,6 @@
   background-color: #bbb;
 }
 
-/* ✅ Order confirmed page */
 .order-confirmed {
   flex: 1;
   display: flex;
@@ -209,5 +208,132 @@
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+/* Media Query */
+@media (max-width: 1024px) {
+  .checkout-container {
+    padding: 30px 15px;
+  }
+
+  .checkout-title {
+    font-size: 2rem;
+  }
+
+  .order-summary,
+  .payment-method,
+  .customer-info {
+    padding: 25px 20px;
+  }
+
+  .order-summary h2,
+  .payment-method h2,
+  .customer-info h2 {
+    font-size: 1.2rem;
+  }
+
+  .order-summary h3 {
+    font-size: 1.3rem;
+  }
+
+  .checkout-actions {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .confirm-btn,
+  .cancel-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .checkout-container {
+    width: 95%;
+    padding: 20px 10px;
+  }
+
+  .checkout-title {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+  }
+
+  .order-summary,
+  .payment-method,
+  .customer-info {
+    padding: 20px 15px;
+  }
+
+  .order-summary li {
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+
+  .order-summary h3 {
+    text-align: left;
+    font-size: 1.25rem;
+  }
+
+  .payment-method label {
+    font-size: 0.95rem;
+  }
+
+  .customer-info label {
+    font-size: 0.95rem;
+  }
+
+  .customer-info input {
+    font-size: 0.95rem;
+    padding: 10px 12px;
+  }
+
+  .checkout-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .confirm-btn,
+  .cancel-btn {
+    width: 100%;
+    font-size: 1rem;
+    padding: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .checkout-container {
+    padding: 15px 10px;
+  }
+
+  .checkout-title {
+    font-size: 1.5rem;
+  }
+
+  .order-summary,
+  .payment-method,
+  .customer-info {
+    padding: 15px 12px;
+  }
+
+  .order-summary li {
+    font-size: 0.95rem;
+  }
+
+  .order-summary h3 {
+    font-size: 1.15rem;
+  }
+
+  .customer-info input {
+    font-size: 0.9rem;
+    padding: 8px 10px;
+  }
+
+  .confirm-btn,
+  .cancel-btn {
+    font-size: 0.95rem;
+    padding: 12px;
   }
 }
